@@ -1,5 +1,4 @@
-const API_URL =
-    "http://127.0.0.1:8000/chat";
+const API_URL = "https://genzbot-c1hi.onrender.com/chat";
 
 const chatBox =
     document.getElementById("chat-box");

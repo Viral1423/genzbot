@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>GenZBot 💀</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <div class="header-left">
+
+                <h1>GenZBot 💀</h1>
+
+                <div id="current-mode">
+                    😎 GenZ
+                </div>
+
+            </div>
+
+            <div class="header-right">
+
+                <select id="mode">
+
+                    <option value="genz">
+                        😎 GenZ
+                    </option>
+
+                    <option value="roast">
+                        🔥 Roast
+                    </option>
+
+                    <option value="rizz">
+                        😏 Rizz
+                    </option>
+
+                    <option value="unhinged">
+                        💀 Unhinged
+                    </option>
+
+                    <option value="motivate">
+                        🚀 Motivate
+                    </option>
+
+                </select>
+
+                <button id="clear-chat">
+                    Clear
+                </button>
+
+            </div>
+
+        </div>
+
+        <div id="chat-box"></div>
+
+        <div class="input-area">
+
+            <div class="input-wrapper">
+
+                <input
+                    type="text"
+                    id="message"
+                    maxlength="500"
+                    placeholder="Message GenZBot..."
+                >
+
+                <small id="counter">
+                    0 / 500
+                </small>
+
+            </div>
+
+            <button
+                id="send-btn"
+                onclick="sendMessage()"
+            >
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
